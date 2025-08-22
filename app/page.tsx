@@ -1,0 +1,1 @@
+export default function Page(){ return <h1>Hello Catering Registration App</h1> }
